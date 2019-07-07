@@ -1,0 +1,15 @@
+Welcome to the ops535 wiki!
+This Github repository contains tools to help you to study OPS535 and manage labs and assignments.
+Please click the following links to check for tools for each labs and assignments:
+
+[Lab 1]
+[Lab 2]
+[Lab 3]
+[Lab 4]
+[Lab 5]
+[Lab 6]
+[Lab 7] 
+[Lab 8]
+[A1]
+[A2]
+
